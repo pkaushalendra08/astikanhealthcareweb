@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+:root {
+  /* Brand Colors */
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172a;
+
+  --background: #ffffff;
+  --foreground: #0f172a;
+
+  --border: #e2e8f0;
+
+  /* Navbar */
+  --navbar-bg: #ffffff;
+  --navbar-text: #0f172a;
+}
